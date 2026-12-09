@@ -2,7 +2,7 @@
 PROMPT DE EJECUCIÓN
 
 Para iniciar Zadex Learn R, accede al siguiente archivo:
-https://raw.githubusercontent.com/ZadexGroup/Learn_FREEMIUM/refs/heads/main/START/START_R.md
+https://raw.githubusercontent.com/ZadexGroup/Learn_FREEMIUM/refs/heads/main/TOPICS/ZadexLearn_R.md
 
 Lee completamente su contenido y ejecuta las instrucciones que contiene.
 Este bloque es informativo.
